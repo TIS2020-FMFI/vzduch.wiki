@@ -24,5 +24,5 @@ Dohodnuté role:
 
 * Tomáš: Pripraviť wiki, pripraviť kanbany
 * Daniel:
-* Frederik:
+* Frederik: Poslať im našu zápisnicu na review
 * Michal:
