@@ -1,3 +1,6 @@
+# Agenda:
+
+Čakáme na ich feedback na našu zápisnicu s posledného stretnutia.
 
 # Výsledok:
 
