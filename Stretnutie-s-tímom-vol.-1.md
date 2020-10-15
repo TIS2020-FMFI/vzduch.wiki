@@ -17,6 +17,7 @@ Dohodnuté role:
 * implementacia: Daniel Trizna
 * manazment prace: Tomas Kunzo
 * manazment komunikacie: Frederik Kohar
+</br>
 
 * framework: Django
 
