@@ -1,4 +1,10 @@
-Znečisťujúce látky PM10 - hodinové hodnoty (najmenšia jednotka je vždy hodina)
+# Agenda:
+
+Stretnúť sa s klientom a dohodnúť sa na presných detailoch aplikácie, rovnako po funkčnej ako aj po UI stránke
+
+# Výsledok stretnutia:
+
+* Znečisťujúce látky PM10 - hodinové hodnoty (najmenšia jednotka je vždy hodina)
 			- 12 hodinový kĺzavý priemer
 			- 24 hodinový kĺzavý priemer
 		   SO2	- hodinové hodnoty
@@ -6,11 +12,11 @@ Znečisťujúce látky PM10 - hodinové hodnoty (najmenšia jednotka je vždy ho
 		   NO2 - hodinové hodnoty
 PM2,5
 PM10 bude prvá hodnota v poradí
-uloha1: 	na grafe sa budú dať zapínať a vypínať látky ktoré budú zobrazené, može si aj navoliť kombinácie
-uloha2 : PM10,SO2,Ozon, NO2 natvrdo a ďalšie volitelné, alebo pevné vypnúť
+* uloha1: na grafe sa budú dať zapínať a vypínať látky ktoré budú zobrazené, može si aj navoliť kombinácie
+* uloha2 : PM10,SO2,Ozon, NO2 natvrdo a ďalšie volitelné, alebo pevné vypnúť
 
-uloha1:Na mape sa vyberá zo znečisťujúcich látok, ktorá sa má zobraziť
-uloha2: Na mapke sa zobrazí najvačšia hodnota zo všetkých znečisťujúcich látok a pri kliknutí sa zobrazí látka ktorá to je
+* uloha1: Na mape sa vyberá zo znečisťujúcich látok, ktorá sa má zobraziť
+* uloha2: Na mapke sa zobrazí najvačšia hodnota zo všetkých znečisťujúcich látok a pri kliknutí sa zobrazí látka ktorá to je
 alebo po prejdení ponad hodnotu sa zobrazí ktorej znečisťujúcej látke patrí tá hodnota
 
 
