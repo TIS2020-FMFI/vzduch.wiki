@@ -10,7 +10,7 @@ Stretnúť sa a ukázať si progress za posledný týždeň na jednotlivých ča
 
 * Dano: Vytvorenie ORM objektov, ktoré simulujú tabuľky z ich databázy - máme lokálnu databázu ako repliku tej ich. Začal písať UNIT testy - fungujú.
 
-* Frederik: Hotová špecifikácia vonkajších interfejsov, doplnený feedback od učiteľa.
+* Frederik: Takmer hotová špecifikácia vonkajších interfejsov, doplnený feedback od učiteľa.
 
 * Tomáš: Hotový návrh používateľského rozhrania, pripravený na feedback od zadávateľa.
 
