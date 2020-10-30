@@ -3,7 +3,9 @@ Dátum: 29.10.2020 <br/>
 
 # Agenda:
 
-Stretnúť sa a ukázať si progress za posledný týždeň na jednotlivých častiach návrhu. Pozrieť sa na odpovede od klienta, brainstorming o nasledujúcich krokoch.
+* Stretnúť sa a ukázať si progress za posledný týždeň na jednotlivých častiach návrhu. 
+* Pozrieť sa na odpovede od klienta, 
+* brainstorming o nasledujúcich krokoch.
 
 # Výsledok stretnutia:
 * Michal má UML component diagram už takmer hotový. Treba do backendu doplniť highcharts komponent a iné, o tom sa dohodnú s Danom. VPN komponent môže byť vyhodený z diagramu, keďže je mimo nášho projektu. Podrobnejšie otázky nechávame na zajtrajšie stretnutie s učiteľom. Rozhodujeme sa či urobíme sekvenčný alebo state diagram. Otázky má aj na UML class diagram.
