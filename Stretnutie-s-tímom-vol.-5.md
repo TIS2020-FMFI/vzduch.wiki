@@ -5,7 +5,8 @@ Dátum: 05.11.2020 <br/>
 
 * Spoločne si prejsť diagramy
 * Zapracovať pripomienky ku katalógu od zadávateľa
-* Podeliť si prácu na ďalší týždeň
+* Všetky časti návrhu zhrnúť do jedného dokumentu
+* Ako ďalej pokračovať na prototype?
 
 # Výsledok stretnutia:
 
