@@ -9,7 +9,7 @@ Dátum: 12.11.2020 <br/>
 # Výsledok stretnutia:
 
 * Prešli sme si hotové component a sequence diagramy
-* Snáď už finálna verzia katalógu bola urobená
+* Snáď už finálna verzia katalógu bola urobená a odoslaná
 * Súbory návrhu sme pridali do issues na gite
 * Vyrobili sme dokument na návrh
 * Všetci musíme zamakať na implementácii, aby sme stíhali
