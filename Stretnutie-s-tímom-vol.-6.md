@@ -16,7 +16,7 @@ Dátum: 12.11.2020 <br/>
 
 # Naplánované úlohy:
 
-* Daniel Trizna: Vytvorí nové implementáčné issues, ktoré si rozdelíme
-* Tomáš Kunzo: 
-* Michal Slávik: 
+* Daniel Trizna: Vytvorí nové implementáčné issues, ktoré si rozdelíme. Pokračuje na vývoji
+* Tomáš Kunzo: Issue #34, #35
+* Michal Slávik: Issue #32, #33
 * Frederik Kohár: Komunikácia katalógu, research na fungovanie javascriptu v mape
