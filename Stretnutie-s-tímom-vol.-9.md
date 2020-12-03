@@ -19,7 +19,7 @@ Dátum: 03.12.2020 <br/>
 
 # Naplánované úlohy:
 
-* Daniel Trizna: Unit testy, 
+* Daniel Trizna: Unit testy, modular admin library
 * Tomáš Kunzo: ostávajú issues z minula
 * Michal Slávik: dokončí tabuľku staníc
 * Frederik Kohár: vyskúma chart.js dokumentáciu pre nastavovanie zobrazenia grafu
