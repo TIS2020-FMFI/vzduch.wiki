@@ -10,11 +10,9 @@ Dátum: 03.12.2020 <br/>
 # Výsledok stretnutia:
 
 * Spraviť issues na nevyhnutné veci na prvé demo
-* Kontaktovať zadávateľa že to chceme deploynuť k nim
 * Rozdeliť si rovnomerne prácu
 * Michal dokončuje tabuľku staníc
 * Dano porieši css, unit testy
-
 
 
 # Naplánované úlohy:
