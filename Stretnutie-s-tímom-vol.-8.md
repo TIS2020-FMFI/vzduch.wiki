@@ -18,6 +18,6 @@ Dátum: 26.11.2020 <br/>
 # Naplánované úlohy:
 
 * Daniel Trizna: Issue #41
-* Tomáš Kunzo:
+* Tomáš Kunzo: Issues #50, #51
 * Michal Slávik: Issues #32, #33
 * Frederik Kohár:
