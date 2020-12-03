@@ -12,11 +12,14 @@ Dátum: 03.12.2020 <br/>
 * Spraviť issues na nevyhnutné veci na prvé demo
 * Kontaktovať zadávateľa že to chceme deploynuť k nim
 * Rozdeliť si rovnomerne prácu
+* Michal dokončuje tabuľku staníc
+* Dano porieši css, unit testy
+
 
 
 # Naplánované úlohy:
 
-* Daniel Trizna: 
-* Tomáš Kunzo: 
-* Michal Slávik:
-* Frederik Kohár:
+* Daniel Trizna: Unit testy, 
+* Tomáš Kunzo: ostávajú issues z minula
+* Michal Slávik: dokončí tabuľku staníc
+* Frederik Kohár: vyskúma chart.js dokumentáciu pre nastavovanie zobrazenia grafu
