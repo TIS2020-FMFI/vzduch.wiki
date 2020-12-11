@@ -19,6 +19,6 @@ Dátum: 10.12.2020 <br/>
 # Naplánované úlohy:
 
 * Daniel Trizna: Modular admin library, api na pridávanie kĺzavého priemeru do grafu
-* Tomáš Kunzo: Wrapper pre tabuľku kĺzavého priemeru, prepojenie s výberom stanice
+* Tomáš Kunzo: Wrapper pre tabuľku kĺzavého priemeru, prepojenie s grafom
 * Michal Slávik: Pomoc Fredovi pri vykresľovaní horizontálnych čiar v grafe
 * Frederik Kohár: Vykresľovanie horizontálnych čiar v grafe
