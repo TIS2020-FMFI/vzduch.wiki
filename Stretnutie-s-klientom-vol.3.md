@@ -4,7 +4,7 @@ Dátum 17.12.2020
 Cieľom tohto stretnutia bolo predstaviť prototyp aplikácie zadávateľom.
 # Výsledok stretnutia:
 Pripomienky od zadávateľa: 
-* číselné hodnoty v celej aplikácií stačí zaokrúhliť na dve desatinné miesta
+* číselné hodnoty v celej aplikácií stačí zaokrúhliť na jedno desatinné miesto
 * označiť obrázky v časti vietor
 * zúženie stĺpca pre názov stanice v tabuľke
 # Naplánované úlohy:
